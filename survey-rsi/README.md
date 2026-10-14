@@ -32,6 +32,15 @@
 
 主题是检索入口，不是证据等级；一篇论文可以出现于多个主题。
 
+## 外部综述与文献地图
+
+| 资源 | 适合用来做什么 |
+| :--- | :--- |
+| [SAIL-Research-Lab / Physical-RSI](https://github.com/SAIL-Research-Lab/Physical-RSI) | 参考其 L0–L5、harness / 模型训练及安全与评估分类，追溯原始论文与 benchmark。属于综述资源，不是方法排行榜。 |
+
+[已核查范围与使用说明](sources.md#physical-rsi专题综述与文献地图) · [其他 awesome 入口](sources.md)  
+资源入口更新：2026-10-14；论文卡片统计与核查日期仍按各自记录。
+
 ## 三组可直接写成小节的对读
 
 | 问题 | 放在一起读 | 要控制的差别 |

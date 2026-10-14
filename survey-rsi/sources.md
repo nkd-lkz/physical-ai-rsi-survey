@@ -2,6 +2,20 @@
 
 优先原始论文和作者网页；下列集合用于发现线索，收录或分类不构成实证认证。
 
+## Physical RSI：专题综述与文献地图
+
+| 资源 | 内容与用途 | 证据状态 |
+| :--- | :--- | :--- |
+| [SAIL-Research-Lab / Physical-RSI](https://github.com/SAIL-Research-Lab/Physical-RSI) | 区分任务执行系统与改进程序；给出 L0–L5 框架，并按 harness、模型训练、安全、验证与 benchmark 组织文献。适合检查综述章节覆盖与追溯遗漏参考文献。 | 已核对公开 README；属于文献集合与作者框架，未逐篇核查其中所有论文。 |
+
+**核查日期：2026-10-14** · [固定版本 README](https://github.com/SAIL-Research-Lab/Physical-RSI/blob/73cf9122386d15d8b2a2098f11b65b6a7dec2b2b/README.md) · [文献目录](https://github.com/SAIL-Research-Lab/Physical-RSI#paper-catalog) · [基准入口](https://github.com/SAIL-Research-Lab/Physical-RSI#catalog-benchmarks)
+
+该资源的分级同时考虑更新对象与任务范围：L1/L3 对应任务执行系统的同任务/跨任务保留性更新；L2/L4 对应改进程序的同任务/跨任务保留性更新；L5 进一步要求匹配预算、受保护的跨任务评估支持后续改进收益。这里转述的是该资源的定义，**不把等级编号直接等同于其他综述的同号等级**，也不据收录位置认定某方法已实现递归增强。
+
+对本综述的用途：把“更新了什么”“在哪些任务上保留收益”“改进程序是否变得更有效”分别列为对照维度；从其 benchmark 和安全/验证目录发现线索，再回到每篇原论文核对协议与结果。本次仅增加资源入口，不复制整个文献目录，不增加正式论文卡片或已核查论文计数。
+
+## 其他 awesome 与主题集合
+
 - [cocacola-lab/awesome-embodied-rsi](https://github.com/cocacola-lab/awesome-embodied-rsi)
 - [harooos/awesome-coding-agents-for-robot-learning](https://github.com/harooos/awesome-coding-agents-for-robot-learning)
 - [visitworld123/Awesome-Robot-Use-Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent)
