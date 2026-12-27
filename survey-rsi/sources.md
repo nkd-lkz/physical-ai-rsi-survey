@@ -14,6 +14,14 @@
 
 对本综述的用途：把“更新了什么”“在哪些任务上保留收益”“改进程序是否变得更有效”分别列为对照维度；从其 benchmark 和安全/验证目录发现线索，再回到每篇原论文核对协议与结果。本次仅增加资源入口，不复制整个文献目录，不增加正式论文卡片或已核查论文计数。
 
+## Comparing update rules
+
+In [Diving into Reliable Self-Evolving Agents: A Survey](https://doi.org/10.20944/preprints202609.0913.v1) (Wang et al., Preprints.org v1, 11 September 2026), Section 2.3 classifies a change by what it affects. If an agent revises its update rule and uses that rule in later rounds, the change reaches the improver level (L3). Section 6.3 and Table 9 describe how to test whether the revised rule produces better updates.
+
+Suppose a robot changes how it selects failed grasps for training. To test the new rule, start both training runs from the same policy checkpoint. Give them the same pool of failed grasps and the same training budget. Use the old selection rule for one copy and the new rule for the other. Compare grasp success in scenes held out from both runs. If each robot collects its own data, also track the number of attempts and the time people spend resetting the scene.
+
+This hypothetical comparison illustrates the evaluation design. It adds no robot experiment or paper card to the catalog.
+
 ## 其他 awesome 与主题集合
 
 - [cocacola-lab/awesome-embodied-rsi](https://github.com/cocacola-lab/awesome-embodied-rsi)

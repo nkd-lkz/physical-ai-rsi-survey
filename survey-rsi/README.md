@@ -37,9 +37,10 @@
 | 资源 | 适合用来做什么 |
 | :--- | :--- |
 | [SAIL-Research-Lab / Physical-RSI](https://github.com/SAIL-Research-Lab/Physical-RSI) | 参考其 L0–L5、harness / 模型训练及安全与评估分类，追溯原始论文与 benchmark。属于综述资源，不是方法排行榜。 |
+| [Diving into Reliable Self-Evolving Agents: A Survey](sources.md#comparing-update-rules) | How can we tell whether a robot learns more from each round of practice after it changes its update rule? |
 
 [已核查范围与使用说明](sources.md#physical-rsi专题综述与文献地图) · [其他 awesome 入口](sources.md)  
-资源入口更新：2026-10-14；论文卡片统计与核查日期仍按各自记录。
+[Reading list update, 27 December 2026](daily/2026-12-27-improver-comparison.md) · Paper counts and review dates are unchanged.
 
 ## 三组可直接写成小节的对读
 
